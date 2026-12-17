@@ -1,3 +1,9 @@
+## v1.1.3 (patch)
+
+Changes since v1.1.2:
+
+- ci: call the shared Update SDKs workflow instead of the inline script (#89) (matt-edmondson)
+
 ## v1.1.3-pre.2 (prerelease)
 
 Changes since v1.1.3-pre.1:
