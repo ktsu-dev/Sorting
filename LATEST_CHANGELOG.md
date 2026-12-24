@@ -1,6 +1,6 @@
-## v1.1.4-pre.2 (prerelease)
+## v1.1.4-pre.3 (prerelease)
 
-Changes since v1.1.4-pre.1:
+Changes since v1.1.4-pre.2:
 
-- Bump Polyfill from 12.0.0 to 12.1.0 (dependabot[bot])
+- Bump the ktsu group with 7 updates (dependabot[bot])
 
