@@ -9,10 +9,10 @@
     "ktsu.Sdk.ConsoleApp": "2.32.1",
     "ktsu.Sdk.Tool": "2.32.1",
     "ktsu.Sdk.App": "2.32.1",
-    "ktsu.Sdk.Windows": "2.32.0",
+    "ktsu.Sdk.Windows": "2.32.1",
     "ktsu.Sdk.Linux": "2.32.1",
     "ktsu.Sdk.macOS": "2.32.1",
-    "ktsu.Sdk.iOS": "2.32.0",
+    "ktsu.Sdk.iOS": "2.32.1",
     "ktsu.Sdk.Android": "2.32.1"
   },
   "test": {
